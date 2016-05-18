@@ -1,2 +1,0 @@
-#wongxinjie's wiki
-### python
