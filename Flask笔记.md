@@ -1,4 +1,3 @@
-##some note about flask
 ###some suggestions
 1. 为flask应用创建一个单独的虚拟环境，用virtualenv。
 2. 尽可能的使用扩展实现而不是自己造轮子。
