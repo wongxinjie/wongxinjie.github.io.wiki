@@ -1,4 +1,4 @@
-from [源](https://github.com/stanzgy/wiki/blob/master/openstack/inside-eventlet-concurrency.md)
+[from](https://github.com/stanzgy/wiki/blob/master/openstack/inside-eventlet-concurrency.md)
 ## motivation
 
 114.113.199.11服务器上nova服务中基于python eventlet实现的定时任务(periodic_task)和
