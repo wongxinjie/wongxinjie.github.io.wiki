@@ -4,7 +4,7 @@
 ##### MySQL权限实战：
  1. GRANT命令使用说明
 先来看一个例子，创建一个只允许从本地登录的超级用户jack，并允许将权限赋予别的用户，密码为：jack.
-```sql
+```
 mysql> grant all privileges on *.* to jack@'localhost' identified by "jack" with grant option;
 Query OK, 0 rows affected (0.01 sec)
 ```
