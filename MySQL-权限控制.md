@@ -8,7 +8,7 @@
 mysql> grant all privileges on *.* to jack@'localhost' identified by "jack" with grant option;
 Query OK, 0 rows affected (0.01 sec)
 ```
-GRANT命令说明：
+GRANT命令说明：  
 1. ALL PRIVILEGES 是表示所有权限，你也可以使用select、update等权限。  
 2. ON 用来指定权限针对哪些库和表。  
 3. *.* 中前面的*号用来指定数据库名，后面的*号用来指定表名。  
