@@ -1,8 +1,4 @@
-1. What is the purpose of the 'nobody' user?
- 54
-down vote
-accepted
-	
+###### What is the purpose of the 'nobody' user?
 
 It's there to run things that don't need any special permissions. It's usually reserved for vulnerable services (httpd, etc) so that if they get hacked, they'll have minimal damage on the rest of the system.
 
