@@ -7,5 +7,5 @@
 ### 发布
 [ansible](http://docs.ansible.com/ansible/index.html)
 
-### web项目在多一项
+### web项目多一项
 [nginx](http://nginx.org/en/docs/)
