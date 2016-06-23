@@ -13,3 +13,6 @@
 [python eventlet并发原理分析](https://github.com/wongxinjie/wongxinjie.github.io/wiki/python-eventlet%E5%B9%B6%E5%8F%91%E5%8E%9F%E7%90%86%E5%88%86%E6%9E%90)
 #### 数据库
 #### 后端
+#### Golang
+[Go指南](https://tour.go-zh.org/list)  
+[Go切片：用法与本质](https://blog.go-zh.org/go-slices-usage-and-internals)  
