@@ -3,7 +3,7 @@
 [Flask笔记](https://github.com/wongxinjie/wongxinjie.github.io/wiki/Flask%E7%AC%94%E8%AE%B0)  
 [tornado笔记](https://github.com/wongxinjie/wongxinjie.github.io/wiki/tornado%E7%AC%94%E8%AE%B0)
 [Gevent笔记](https://github.com/wongxinjie/wongxinjie.github.io/wiki/Gevent%E7%AC%94%E8%AE%B0)  
-[消息队列](https://github.com/wongxinjie/wongxinjie.github.io/wiki/python%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97)  
+[Python消息队列](https://github.com/wongxinjie/wongxinjie.github.io/wiki/python%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97)  
 [Python测试](https://github.com/wongxinjie/wongxinjie.github.io/wiki/Python%E6%B5%8B%E8%AF%95)  
 
 [Gunicorn笔记](https://github.com/wongxinjie/wongxinjie.github.io/wiki/Gunicorn%E7%AC%94%E8%AE%B0)  
