@@ -6,3 +6,5 @@ sudo apt-get install python3.5
 sudo rm /usr/bin/python3
 sudo ln -s /usr/bin/python3.5  /usr/bin/python3
 ```
+* 机器集群存在的坑
+1. 时间同步, CST/HKT等等
