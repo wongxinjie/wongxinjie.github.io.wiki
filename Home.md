@@ -12,9 +12,11 @@
   
 [python eventlet并发原理分析](https://github.com/wongxinjie/wongxinjie.github.io/wiki/python-eventlet%E5%B9%B6%E5%8F%91%E5%8E%9F%E7%90%86%E5%88%86%E6%9E%90)
 #### 数据库
+[数据库事务](https://github.com/wongxinjie/wongxinjie.github.io/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E4%BA%8B%E5%8A%A1)
 #### NoSQL
 [Redis笔记](https://github.com/wongxinjie/wongxinjie.github.io/wiki/Redis%E7%AC%94%E8%AE%B0)
 #### 后端
+[后端之路](https://github.com/wongxinjie/wongxinjie.github.io/wiki/%E5%90%8E%E7%AB%AF%E4%B9%8B%E8%B7%AF)
 ##### 消息中间件
 [ZMQ](https://github.com/wongxinjie/wongxinjie.github.io/wiki/ZMQ)  
 [nanomsg](http://nanomsg.org/)  
