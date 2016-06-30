@@ -23,3 +23,5 @@
 #### Golang
 [Go指南](https://tour.go-zh.org/list)  
 [Go切片：用法与本质](https://blog.go-zh.org/go-slices-usage-and-internals)  
+
+[Golang学习笔记](https://github.com/wongxinjie/wongxinjie.github.io/wiki/Golang%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0)
