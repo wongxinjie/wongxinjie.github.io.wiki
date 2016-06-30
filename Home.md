@@ -15,6 +15,9 @@
 #### NoSQL
 [Redis笔记](https://github.com/wongxinjie/wongxinjie.github.io/wiki/Redis%E7%AC%94%E8%AE%B0)
 #### 后端
+##### 消息中间件
+[ZMQ](http://zeromq.org/)
+[nanomsg](http://nanomsg.org/)
 #### Golang
 [Go指南](https://tour.go-zh.org/list)  
 [Go切片：用法与本质](https://blog.go-zh.org/go-slices-usage-and-internals)  
