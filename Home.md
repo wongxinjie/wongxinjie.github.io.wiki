@@ -16,7 +16,7 @@
 [Redis笔记](https://github.com/wongxinjie/wongxinjie.github.io/wiki/Redis%E7%AC%94%E8%AE%B0)
 #### 后端
 ##### 消息中间件
-[ZMQ](http://zeromq.org/)  
+[ZMQ](https://github.com/wongxinjie/wongxinjie.github.io/wiki/ZMQ)  
 [nanomsg](http://nanomsg.org/)  
 #### Golang
 [Go指南](https://tour.go-zh.org/list)  
