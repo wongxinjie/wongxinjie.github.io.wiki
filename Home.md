@@ -13,6 +13,7 @@
 [python eventlet并发原理分析](https://github.com/wongxinjie/wongxinjie.github.io/wiki/python-eventlet%E5%B9%B6%E5%8F%91%E5%8E%9F%E7%90%86%E5%88%86%E6%9E%90)
 #### 数据库
 #### NoSQL
+[Redis笔记](https://github.com/wongxinjie/wongxinjie.github.io/wiki/Redis%E7%AC%94%E8%AE%B0)
 #### 后端
 #### Golang
 [Go指南](https://tour.go-zh.org/list)  
