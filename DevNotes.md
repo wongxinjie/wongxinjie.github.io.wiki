@@ -13,4 +13,4 @@ sudo ln -s /usr/bin/python3.5  /usr/bin/python3
 sudo apt-get -f install
 
 #### Diff file one from another
-join -v file1 file2 > file3
+join -v 1 file1 file2 > file3
