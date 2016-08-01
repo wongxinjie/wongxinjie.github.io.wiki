@@ -11,3 +11,6 @@ sudo ln -s /usr/bin/python3.5  /usr/bin/python3
 
 ##### dpkg安装提示缺少依赖
 sudo apt-get -f install
+
+#### Diff file one from another
+job -v file1 file2 > file3
