@@ -21,7 +21,7 @@ down vote
 	
 
 Step 1: Remove lock file.
-sudo rm /var/lib/mongodb/mongod.lock
+sudo rm /data/db/mongod.lock
 
 Step 2: Repair mongodb. 
 sudo mongod --repair 
